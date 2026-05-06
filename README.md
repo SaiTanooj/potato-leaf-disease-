@@ -1,10 +1,10 @@
 Overview
 This project combines a fine-tuned EfficientNet-B0 model with Gemini AI to help farmers identify and respond to potato crop diseases. Users upload a leaf photo, the model classifies it, and Gemini generates actionable remedies.
-Supported Classes:
-
- Early Blight (Alternaria solani)
+Supported Classes: Early Blight (Alternaria solani)
 Late Blight (Phytophthora infestans)
 Healthy
+
+
 Seven architectures were trained and benchmarked on the same dataset:
 ResNet18 · ResNet50 · ResNet101 · VGG16 · MobileNet · EfficientNet-B0 · DenseNet
 Training Configuration:
